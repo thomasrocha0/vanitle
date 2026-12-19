@@ -1377,6 +1377,7 @@
       }
     ],
     "symbolRules": "At most 2 symbols on a plate.",
+    "maxSymbols": 2,
     "forbiddenPatterns": [],
     "notes": "One source says the digit 0 is not allowed. minLength is a default; no source states a minimum.",
     "needsReview": true,

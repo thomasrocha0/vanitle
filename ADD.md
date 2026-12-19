@@ -31,7 +31,10 @@ vanitle/
 │   ├── attempts.js      # guesses used per player for today
 │   ├── http-utils.js    # JSON responses, body parsing, cookies, HttpError
 │   ├── static.js        # serves files from public/
-│   └── data/puzzles.json
+│   ├── plates.js        # checks plate rules, picks each puzzle's state
+│   └── data/
+│       ├── puzzles.json
+│       └── plates.json  # each state's plate image, rules and text areas
 ├── scripts/
 │   └── generate-plates.mjs  # builds 48 plate SVGs and their plates.json entries
 ├── package.json         # "npm start"; no dependencies
@@ -43,10 +46,21 @@ vanitle/
 
 ### `GET /puzzle`
 
-Returns today's puzzle. The response never includes the answer.
+Returns today's puzzle and the state plate to show it on. The response never includes the answer. Returns 404 on a day with no puzzle.
 
 ```json
-{ "id": 42, "date": "2026-12-19", "plate": "GR8 D8", "maxGuesses": 5 }
+{
+  "id": 42,
+  "date": "2026-12-19",
+  "plate": "GR8 D8",
+  "maxGuesses": 5,
+  "state": {
+    "name": "Minnesota",
+    "svg": "<svg ...>...</svg>",
+    "textColor": "#111111",
+    "textAreas": [{ "x": 22, "y": 46, "width": 256, "height": 72, "maxChars": 7 }]
+  }
+}
 ```
 
 ### `POST /submit`
@@ -120,6 +134,18 @@ Response:
 - Each box has `x`, `y`, `width`, `height` and `maxChars`. Most plates have one box. Plates with artwork in the middle, like Alaska's flag, have one box on each side of it.
 - Characters fill the boxes in order, left to right. They are split as evenly as possible, with any extra going to the earlier box, and no box gets more than its `maxChars`. For example, `IM2BZ` on Alaska becomes `IM2` and `BZ`.
 - **Why:** real plates print characters around their artwork, not over it. A list of boxes covers both layouts with one format.
+
+### 9. Each puzzle is shown on a state that could really issue it
+
+- `server/plates.js` checks the puzzle's plate text against every state's rules in `plates.json`:
+  - allowed characters and their positions
+  - symbols, leaving out ones tied to another plate design such as California's Kids plate
+  - `maxSymbols`
+  - length, with half-width symbols counting 1/2
+  - `forbiddenPatterns`
+- One state is picked from the states that pass. The pick is seeded by a hash of the puzzle's `id` and `date`, so every player gets the same state and a server restart doesn't change it.
+- At startup the server warns about any puzzle that no state allows.
+- **Why:** the game should only show plates that could exist in real life. A seeded pick keeps everyone on the same plate without storing anything.
 
 ## Possible later additions
 

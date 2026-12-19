@@ -6,11 +6,14 @@ import { getOrCreatePlayerId, HttpError, readJsonBody, sendJson } from './http-u
 
 const MAX_GUESS_LENGTH = 100;
 
-// GET /puzzle -> { id, date, plate, maxGuesses }  (never the answer)
+// GET /puzzle -> { id, date, plate, maxGuesses, state: { name, svg, textColor, textAreas } }
+// (never the answer)
 export function handlePuzzle(req, res) {
   getOrCreatePlayerId(req, res); // make sure the player has an ID cookie before guessing
   const date = todayKey();
-  sendJson(res, 200, toPublicPuzzle(getTodaysPuzzle(), date));
+  const puzzle = getTodaysPuzzle();
+  if (!puzzle) throw new HttpError(404, 'No puzzle today');
+  sendJson(res, 200, toPublicPuzzle(puzzle, date));
 }
 
 // POST /submit { puzzleId, guess } -> { correct, guessesLeft, answer }
@@ -27,6 +30,7 @@ export async function handleSubmit(req, res) {
 
   const date = todayKey();
   const puzzle = getTodaysPuzzle();
+  if (!puzzle) throw new HttpError(404, 'No puzzle today');
 
   // TODO: automatic refresh if out of date
   if (puzzleId !== puzzle.id) {
