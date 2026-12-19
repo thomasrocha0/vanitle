@@ -1,0 +1,13 @@
+{
+  "name": "vanitle",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Daily vanity license plate deciphering game",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

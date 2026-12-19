@@ -1,0 +1,2492 @@
+{
+  "Alabama": {
+    "img": "plates/alabama.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1c3a78",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Character color and text placement are not stated in the sources; drawn from a general description (bay and sky graphic)."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Alaska": {
+    "img": "plates/alaska.svg",
+    "minLength": 1,
+    "maxLength": 6,
+    "textColor": "#1f418a",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      },
+      {
+        "x": 178,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No punctuation or symbols.",
+    "forbiddenPatterns": [
+      "^....[0-9]{2}$",
+      "^...[0-9]{3}$",
+      "^[0-9]{2}....$",
+      "^[0-9]{3}...$"
+    ],
+    "notes": "Text is centered. Forbidden patterns (XXXX99, XXX999, 99XXXX, 999XXX) are reserved for standard-issue serials. Letter O and digit 0 are tracked as different characters. minLength is unconfirmed.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Character rules come from akplates.org, a collector's site last updated in 2018, not from the DMV. Alaska's official Form 803 has the character list but it could not be read.",
+      "minLength is a guess (1).",
+      "Position of the flag on real personalized plates is not confirmed."
+    ],
+    "sources": [
+      "https://akplates.org/rules.html",
+      "https://akplates.org/personal.html",
+      "https://dmv.alaska.gov/vehicle-services/license-plates",
+      "https://dmv.alaska.gov/media/mwmblbsm/803.pdf",
+      "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Alaska"
+    ]
+  },
+  "Arizona": {
+    "img": "plates/arizona.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1e5a3a",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Header and footer colors are guesses; sources only describe a desert landscape with dark green characters."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Arkansas": {
+    "img": "plates/arkansas.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Header and footer colors are guesses; sources only describe black characters on a diamond background."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "California": {
+    "img": "plates/california.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#2e5cb0",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [
+      {
+        "char": "♥",
+        "name": "heart",
+        "positions": "any",
+        "plateVariant": "Kids"
+      },
+      {
+        "char": "★",
+        "name": "star",
+        "positions": "any",
+        "plateVariant": "Kids"
+      },
+      {
+        "char": "✋",
+        "name": "hand",
+        "positions": "any",
+        "plateVariant": "Kids"
+      },
+      {
+        "char": "+",
+        "name": "plus",
+        "positions": "any",
+        "plateVariant": "Kids"
+      }
+    ],
+    "symbolRules": "Symbols appear only on the Kids plate (Have a Heart, Be a Star, Help Our Kids), not on the standard plate shown here: one symbol plus 2-6 letters or digits (Vehicle Code 5072).",
+    "forbiddenPatterns": [],
+    "notes": "The DMV refuses configurations that swap letters and digits in a way that could be confused with an existing standard plate.",
+    "needsReview": true,
+    "reviewNotes": [
+      "One third-party source says a half-space is allowed on standard plates (typed as / when ordering). Not confirmed by the DMV, so not included."
+    ],
+    "sources": [
+      "https://law.justia.com/codes/california/2022/code-veh/division-3/chapter-1/article-8-4/section-5072/",
+      "https://www.dmv.ca.gov/portal/vehicle-registration/license-plates-decals-and-placards/how-to-obtain-personalized-and-special-interest-license-plates/",
+      "https://dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/special-plates/personalized-license-plate-applications/",
+      "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_California",
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state"
+    ]
+  },
+  "Colorado": {
+    "img": "plates/colorado.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f6b3f",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Connecticut": {
+    "img": "plates/connecticut.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3f80",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "One source allows a period (.); the other allows no symbols, so none are included."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Delaware": {
+    "img": "plates/delaware.svg",
+    "minLength": 2,
+    "maxLength": 6,
+    "textColor": "#f2c230",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 6
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (6 vs 7) and spaces (allowed vs not); the stricter rule is used."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Florida": {
+    "img": "plates/florida.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1e7a3c",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 4
+      },
+      {
+        "x": 178,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Whether personalized characters are split around the center orange (as standard serials are) is not confirmed."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Georgia": {
+    "img": "plates/georgia.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Hawaii": {
+    "img": "plates/hawaii.svg",
+    "minLength": 2,
+    "maxLength": 6,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 6
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (6 vs 7) and on a hyphen (-); the stricter rule is used and no hyphen is included.",
+      "Positions of \"HAWAII\" and \"ALOHA STATE\" are from memory, not the sources."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Idaho": {
+    "img": "plates/idaho.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Illinois": {
+    "img": "plates/illinois.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#c0262d",
+    "textAreas": [
+      {
+        "x": 70,
+        "y": 46,
+        "width": 208,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Character color is not stated in the sources; red is from memory.",
+      "One source says vanity plates are all letters or all numbers, with letter-number mixes only in set formats. Not enforced here."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Indiana": {
+    "img": "plates/indiana.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3a7a",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (7 vs 8); the stricter rule is used.",
+      "State name position is not stated in the sources."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Iowa": {
+    "img": "plates/iowa.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Kansas": {
+    "img": "plates/kansas.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Kentucky": {
+    "img": "plates/kentucky.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3f80",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "The state outline to the left of the characters is left out.",
+      "One source allows a hyphen (-); the other allows no symbols, so none is included.",
+      "One source says the letters I, O, Q and U are banned. Not enforced here."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Louisiana": {
+    "img": "plates/louisiana.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3f9a",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "One source allows a period (.) and an apostrophe ('); the other allows no symbols, so none are included.",
+      "One source says plates must start with at least 2 letters. Not enforced here.",
+      "The temporary America 250 symbol in the center is left out."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Maine": {
+    "img": "plates/maine.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3f80",
+    "textAreas": [
+      {
+        "x": 70,
+        "y": 46,
+        "width": 208,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Maryland": {
+    "img": "plates/maryland.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "One source allows a hyphen (-) and a period (.); the other allows no symbols, so none are included.",
+      "The flag graphic is drawn as a thin strip; its real position is not stated in the sources."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Massachusetts": {
+    "img": "plates/massachusetts.svg",
+    "minLength": 2,
+    "maxLength": 6,
+    "textColor": "#c0262d",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 6
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [
+      "^.?[0-9]",
+      "[0-9][A-Z]",
+      "^[A-Z]*0"
+    ],
+    "notes": "Must start with at least 2 letters; digits only at the end; the first digit cannot be 0. minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on spaces; the stricter rule (no spaces) is used.",
+      "Start-with-letters and digits-at-end rules come from one source only."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Michigan": {
+    "img": "plates/michigan.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f4fa0",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "One source says the letter O is printed as the digit 0. minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Letter O to digit 0 conversion comes from one source only. If true, clues should not use the letter O."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Minnesota": {
+    "img": "plates/minnesota.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Header and footer text placement is from memory; sources list \"Explore Minnesota.com\" and \"10,000 Lakes\" without positions."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Mississippi": {
+    "img": "plates/mississippi.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 4
+      },
+      {
+        "x": 178,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Whether personalized characters are split around the magnolia separator is not confirmed."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Missouri": {
+    "img": "plates/missouri.svg",
+    "minLength": 2,
+    "maxLength": 6,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 6
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (6 vs 7) and on a hyphen (-) and apostrophe ('); the stricter rule is used and no symbols are included."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Montana": {
+    "img": "plates/montana.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#ffffff",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "One source says the letter O is printed as the digit 0. minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "The white state outline is left out.",
+      "One source allows an ampersand (&); the other allows no symbols, so none is included.",
+      "Letter O to digit 0 conversion comes from one source only."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Nebraska": {
+    "img": "plates/nebraska.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Nevada": {
+    "img": "plates/nevada.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "The small state-shaped separator used on standard serials is left out."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "New Hampshire": {
+    "img": "plates/new-hampshire.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1e6b3a",
+    "textAreas": [
+      {
+        "x": 70,
+        "y": 46,
+        "width": 208,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [
+      {
+        "positions": "any",
+        "char": "&",
+        "name": "ampersand"
+      },
+      {
+        "positions": "any",
+        "char": "+",
+        "name": "plus"
+      },
+      {
+        "positions": "any",
+        "char": "-",
+        "name": "hyphen"
+      }
+    ],
+    "symbolRules": "At most 2 symbols on a plate.",
+    "forbiddenPatterns": [],
+    "notes": "One source says the digit 0 is not allowed. minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Symbols (& + -) come from one source only; the other lists none.",
+      "Header and footer placement and the Old Man graphic position are from memory."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "New Jersey": {
+    "img": "plates/new-jersey.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on spaces; the stricter rule (no spaces) is used.",
+      "The state-shaped separator used on standard serials is left out."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats",
+      "https://en.wikipedia.org/wiki/Vanity_plate"
+    ]
+  },
+  "New Mexico": {
+    "img": "plates/new-mexico.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#c0262d",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 4
+      },
+      {
+        "x": 178,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (7 vs 8 on some designs); 7 is used.",
+      "The Zia position (center separator) is from memory. Yucca graphics are drawn as simple turquoise shapes."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "New York": {
+    "img": "plates/new-york.svg",
+    "minLength": 2,
+    "maxLength": 8,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 8
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "",
+    "needsReview": true,
+    "reviewNotes": [
+      "The state-shaped separator used on standard serials is left out."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "North Carolina": {
+    "img": "plates/north-carolina.svg",
+    "minLength": 2,
+    "maxLength": 8,
+    "textColor": "#1f3f9a",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 8
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [
+      {
+        "positions": "any",
+        "char": "&",
+        "name": "ampersand",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "#",
+        "name": "hash",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "+",
+        "name": "plus",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "$",
+        "name": "dollar",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "/",
+        "name": "slash",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "=",
+        "name": "equals",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "*",
+        "name": "asterisk",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "?",
+        "name": "question mark",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "@",
+        "name": "at",
+        "countsAs": 1
+      },
+      {
+        "positions": "any",
+        "char": "'",
+        "name": "apostrophe",
+        "countsAs": 0.5
+      },
+      {
+        "positions": "any",
+        "char": "-",
+        "name": "hyphen",
+        "countsAs": 0.5
+      },
+      {
+        "positions": "any",
+        "char": ",",
+        "name": "comma",
+        "countsAs": 0.5
+      },
+      {
+        "positions": "any",
+        "char": "!",
+        "name": "exclamation mark",
+        "countsAs": 0.5
+      },
+      {
+        "positions": "any",
+        "char": ":",
+        "name": "colon",
+        "countsAs": 0.5
+      },
+      {
+        "positions": "any",
+        "char": ".",
+        "name": "period",
+        "countsAs": 0.5
+      }
+    ],
+    "symbolRules": "Full-width symbols count as 1 character, half-width symbols as 1/2.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "The symbol list comes from one third-party source; NCDOT's special characters guide could not be read (404). The other source lists no symbols.",
+      "Header and footer placement is from memory."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "North Dakota": {
+    "img": "plates/north-dakota.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Ohio": {
+    "img": "plates/ohio.svg",
+    "minLength": 4,
+    "maxLength": 7,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "",
+    "needsReview": true,
+    "reviewNotes": [
+      "Minimum of 4 comes from one source only.",
+      "One source allows a hyphen (-); the other allows no symbols, so none is included.",
+      "\"OHIO\" in the top banner is from memory; the source only says the banner holds the slogan."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Oklahoma": {
+    "img": "plates/oklahoma.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#ffffff",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "One source allows a hyphen (-); the other allows no symbols, so none is included.",
+      "The blue images along the bottom are drawn as stars; the white star separator is left out."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Oregon": {
+    "img": "plates/oregon.svg",
+    "minLength": 2,
+    "maxLength": 6,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      },
+      {
+        "x": 178,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (6 vs 7) and a hyphen (-); the stricter rule is used and no hyphen is included.",
+      "Whether personalized characters are split around the center tree is not confirmed."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Pennsylvania": {
+    "img": "plates/pennsylvania.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3f9a",
+    "textAreas": [
+      {
+        "x": 70,
+        "y": 46,
+        "width": 208,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [
+      {
+        "positions": "any",
+        "char": "-",
+        "name": "hyphen"
+      }
+    ],
+    "symbolRules": "",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "The Liberty Bell position is not stated in the sources; drawn on the left."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Rhode Island": {
+    "img": "plates/rhode-island.svg",
+    "minLength": 2,
+    "maxLength": 6,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 6
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "South Carolina": {
+    "img": "plates/south-carolina.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 70,
+        "y": 46,
+        "width": 208,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (7 vs 8) and an ampersand (&); the stricter rule is used and no symbols are included."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "South Dakota": {
+    "img": "plates/south-dakota.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3f9a",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "One source says the digits 1 and 2 alone are not issued. minLength is a default; no source states a minimum.",
+    "needsReview": false,
+    "reviewNotes": [],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Tennessee": {
+    "img": "plates/tennessee.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#ffffff",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 4
+      },
+      {
+        "x": 178,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Character color is not stated in the sources; white is assumed on the blue plate.",
+      "The state outline around \"TENNESSEE\" is left out, and \"THE VOLUNTEER STATE\" is placed at the bottom instead of the left.",
+      "Whether personalized characters are split around the center Tri-Star is not confirmed."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Texas": {
+    "img": "plates/texas.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on symbols (one lists a heart, star, Texas silhouette, hyphen and period on some designs; the other lists a hyphen, apostrophe and ampersand); none are included."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Utah": {
+    "img": "plates/utah.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "The skier graphic is drawn as mountains only. Both slogans are placed at the bottom; the source has \"Life Elevated\" at the top."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Vermont": {
+    "img": "plates/vermont.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#ffffff",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "One source says the letter O is printed as the digit 0. minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Letter O to digit 0 conversion comes from one source only."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Virginia": {
+    "img": "plates/virginia.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3f9a",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [
+      {
+        "positions": "any",
+        "char": "-",
+        "name": "hyphen"
+      }
+    ],
+    "symbolRules": "",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Wikipedia says spaces and hyphens count as half a character (up to 7.5 total). Treated here as a full character with a max of 7.",
+      "Sources disagree on @ and period (.); not included."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats",
+      "https://en.wikipedia.org/wiki/Vanity_plate"
+    ]
+  },
+  "Washington": {
+    "img": "plates/washington.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1d3170",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "One source allows a hyphen (-); the other table lists none, so none is included."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "West Virginia": {
+    "img": "plates/west-virginia.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#1f3f9a",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "One source says numbers 1-2000 alone are not issued. minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (7 vs 8); 7 is used.",
+      "The state-outline separator is left out."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Wisconsin": {
+    "img": "plates/wisconsin.svg",
+    "minLength": 2,
+    "maxLength": 7,
+    "textColor": "#111111",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 46,
+        "width": 256,
+        "height": 72,
+        "maxChars": 7
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "One source says the letter O is printed as the digit 0. minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Letter O to digit 0 conversion comes from one source only."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  },
+  "Wyoming": {
+    "img": "plates/wyoming.svg",
+    "minLength": 2,
+    "maxLength": 5,
+    "textColor": "#ffffff",
+    "textAreas": [
+      {
+        "x": 22,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 3
+      },
+      {
+        "x": 178,
+        "y": 44,
+        "width": 100,
+        "height": 74,
+        "maxChars": 2
+      }
+    ],
+    "characters": [
+      {
+        "type": "letter",
+        "values": "A-Z",
+        "positions": "any"
+      },
+      {
+        "type": "digit",
+        "values": "0-9",
+        "positions": "any"
+      },
+      {
+        "type": "space",
+        "values": " ",
+        "positions": "interior",
+        "countsTowardLength": true
+      }
+    ],
+    "symbols": [],
+    "symbolRules": "No symbols.",
+    "forbiddenPatterns": [],
+    "notes": "One source says no more than 3 W or M characters. minLength is a default; no source states a minimum.",
+    "needsReview": true,
+    "reviewNotes": [
+      "Sources disagree on length (5 vs 7); the stricter rule is used.",
+      "The Bucking Horse and Rider position (center) is from memory."
+    ],
+    "sources": [
+      "https://www.vanityplategenerator.com/blog/vanity-plate-character-limits-by-state",
+      "https://7letterlicenseplategenerator.app/learn/7-character-plate-state-rules",
+      "https://en.wikipedia.org/wiki/United_States_license_plate_designs_and_serial_formats"
+    ]
+  }
+}

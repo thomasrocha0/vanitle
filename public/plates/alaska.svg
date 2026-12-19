@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150" role="img" aria-label="Alaska license plate">
+  <!-- Simplified rendering of Alaska's "Standard Gold" flag plate (gold, blue lettering, waving state flag in the center).
+       Characters are left out; draw them in the text area given in server/data/plates.json. -->
+  <defs>
+    <path id="star" d="M0,-1 L0.2245,-0.309 L0.951,-0.309 L0.363,0.118 L0.588,0.809 L0,0.382 L-0.588,0.809 L-0.363,0.118 L-0.951,-0.309 L-0.2245,-0.309 Z"/>
+  </defs>
+
+  <rect x="2" y="2" width="296" height="146" rx="12" fill="#f4c430" stroke="#2f5aa8" stroke-width="3"/>
+
+  <!-- Bolt holes -->
+  <g fill="#d39f1c">
+    <ellipse cx="86" cy="13" rx="6" ry="3"/>
+    <ellipse cx="214" cy="13" rx="6" ry="3"/>
+    <ellipse cx="86" cy="137" rx="6" ry="3"/>
+    <ellipse cx="214" cy="137" rx="6" ry="3"/>
+  </g>
+
+  <!-- Registration sticker (rear plate, top right) -->
+  <rect x="244" y="10" width="40" height="20" rx="3" fill="#6fa6e6"/>
+  <rect x="244" y="24" width="40" height="6" fill="#4a86d4"/>
+
+  <!-- State name -->
+  <text x="150" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="4" fill="#2a4f9e">ALASKA</text>
+
+  <!-- Waving state flag on a pole, lighter than the characters so they stay readable over it.
+       Drawn in a 100x130 box, scaled to about 50x65 and centered on the plate. -->
+  <g transform="translate(126 50) scale(0.5)">
+    <!-- Pole -->
+    <rect x="6" y="4" width="8" height="122" rx="4" fill="#6c8fd8" stroke="#fde59a" stroke-width="3"/>
+    <!-- Flag -->
+    <path d="M14,8 C32,0 50,14 70,12 C80,11 88,14 95,18 L93,97 C85,92 76,90 66,92 C46,96 32,84 14,91 Z"
+          fill="#6c8fd8" stroke="#fde59a" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Stars -->
+    <g fill="#ffd23f" stroke="#fff0b8" stroke-width="0.15">
+      <use href="#star" transform="translate(27 20) scale(7.5)"/>
+      <use href="#star" transform="translate(35 40) scale(7.5)"/>
+      <use href="#star" transform="translate(46 53) scale(7.5)"/>
+      <use href="#star" transform="translate(77 52) scale(7.5)"/>
+      <use href="#star" transform="translate(47 70) scale(7.5)"/>
+      <use href="#star" transform="translate(68 69) scale(7.5)"/>
+      <use href="#star" transform="translate(48 86) scale(7.5)"/>
+      <use href="#star" transform="translate(69 86) scale(7.5)"/>
+    </g>
+  </g>
+
+  <!-- Bottom slogan -->
+  <text x="150" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="11" letter-spacing="2" fill="#2a4f9e">THE LAST FRONTIER</text>
+</svg>

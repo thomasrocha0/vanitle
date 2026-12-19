@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150" role="img" aria-label="California license plate">
+  <!-- Simplified rendering of the standard California plate (white, red script, blue characters).
+       Characters are left out; draw them in the text area given in server/data/plates.json. -->
+  <rect x="2" y="2" width="296" height="146" rx="12" fill="#fbfaf4" stroke="#6f93d3" stroke-width="3"/>
+
+  <!-- Bolt holes -->
+  <g fill="#cfccc2">
+    <ellipse cx="86" cy="13" rx="6" ry="3"/>
+    <ellipse cx="214" cy="13" rx="6" ry="3"/>
+    <ellipse cx="86" cy="137" rx="6" ry="3"/>
+    <ellipse cx="214" cy="137" rx="6" ry="3"/>
+  </g>
+
+  <!-- Registration sticker (rear plate, top right) -->
+  <rect x="244" y="10" width="40" height="20" rx="3" fill="#f2c43d"/>
+  <rect x="244" y="24" width="40" height="6" rx="0" fill="#dba224"/>
+
+  <!-- State name in script -->
+  <text x="150" y="38" text-anchor="middle" font-family="'Brush Script MT', 'Segoe Script', 'Lucida Handwriting', cursive" font-size="32" fill="#d64541">California</text>
+
+  <!-- Bottom slogan -->
+  <text x="150" y="137" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1" fill="#d64541">dmv.ca.gov</text>
+</svg>
