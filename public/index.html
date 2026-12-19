@@ -5,24 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vanitle</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-  <nav>
-
-  </nav>
   <main>
-    <h1 id="heading">Vanitle</h1>
-    <p id="pageDescription">Welcome to Vanitle, the daily vanity plate deciphering game!</p>
-    <div id="plate">
-      <p id="plateText"></p>
-    </div>
+    <header>
+      <h1 id="heading">Vanitle</h1>
+      <p id="pageDescription">Welcome to Vanitle, the daily vanity plate deciphering game!</p>
+    </header>
+
+    <figure id="plate" aria-busy="true">
+      <p id="plateText" class="placeholder">Loading today's plate…</p>
+      <figcaption id="plateCaption"></figcaption>
+    </figure>
 
     <form method="post" action="/submit">
-      <input type="text" id="guess">
+      <label for="guess">What does the plate say?</label>
+      <input type="text" id="guess" name="guess" autocomplete="off" spellcheck="false" required aria-describedby="guessesLeft">
       <button type="submit">Submit</button>
     </form>
 
+    <p id="guessesLeft" aria-live="polite"></p>
+    <p id="status" role="status"></p>
   </main>
 </body>
 </html>
