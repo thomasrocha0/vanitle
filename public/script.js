@@ -29,15 +29,91 @@ function getPuzzle() {
 getPuzzle();
 setTimeout(getPuzzle, nextMidnight - now);
 
+// ---------- Guessing ----------
+
+const form = document.querySelector('form');
+const guessInput = document.getElementById('guess');
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+
+  const guess = guessInput.value.trim();
+  if (!guess || !puzzle) return;
+
+  setFormEnabled(false);
+  fetch('/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ puzzleId: puzzle.id, guess }),
+  })
+    .then(response => response.json().then(body => ({ ok: response.ok, body })))
+    .then(({ ok, body }) => {
+      if (!ok) throw new Error(body.error || 'Could not submit your guess');
+      handleResult(body, guess);
+    })
+    .catch(err => {
+      showStatus(err.message);
+      setFormEnabled(true);
+    });
+});
+
+// result: { correct, guessesLeft, answer }; answer is only set once the game is over.
+function handleResult(result, guess) {
+  renderGuesses(puzzle.maxGuesses - result.guessesLeft, puzzle.maxGuesses, result.correct);
+
+  if (result.correct) {
+    showStatus(`Correct! The plate says "${result.answer}".`);
+  } else if (result.answer) {
+    showStatus(`Out of guesses. The plate says "${result.answer}".`);
+  } else {
+    showStatus(``);
+    guessInput.value = '';
+    setFormEnabled(true);
+    guessInput.focus();
+  }
+}
+
+function showStatus(message) {
+  document.getElementById('status').textContent = message;
+}
+
+function setFormEnabled(enabled) {
+  guessInput.disabled = !enabled;
+  form.querySelector('button').disabled = !enabled;
+}
+
 // ---------- Rendering ----------
 
 function renderPuzzle(p) {
   renderPlate(p.state, p.plate);
-  document.getElementById('guessesLeft').textContent = guessesText(p.maxGuesses);
+
+  // Restore today's progress from the server, so a reload shows the same circles.
+  const { guessesUsed, solved, answer } = p.progress;
+  renderGuesses(guessesUsed, p.maxGuesses, solved);
+
+  if (solved) {
+    showStatus(`Correct! The plate says "${answer}".`);
+    setFormEnabled(false);
+  } else if (answer) {
+    showStatus(`Out of guesses. The plate says "${answer}".`);
+    setFormEnabled(false);
+  } else {
+    showStatus('');
+    setFormEnabled(true);
+  }
 }
 
-function guessesText(count) {
-  return `${count} ${count === 1 ? 'guess' : 'guesses'} left`;
+function renderGuesses(used, max, solved = false) {
+  const circles = Array.from({ length: max }, (_, i) => {
+    const li = document.createElement('li');
+    if (i < used) li.className = solved && i === used - 1 ? 'used correct' : 'used';
+    return li;
+  });
+  document.getElementById('guessCircles').replaceChildren(...circles);
+
+  const left = max - used;
+  document.getElementById('guessesLeft').textContent =
+    `${left} ${left === 1 ? 'guess' : 'guesses'} left out of ${max}`;
 }
 
 // Draws the state's plate SVG with the puzzle text placed in its text areas.
@@ -61,7 +137,7 @@ function renderPlate(state, text) {
     el.setAttribute('font-weight', 'bold');
     el.setAttribute('font-size', area.height * 0.85);
     el.setAttribute('fill', state.textColor);
-    el.setAttribute('aria-hidden', 'true'); // the SVG's aria-label already reads the text
+    el.setAttribute('aria-hidden', 'true');
     el.textContent = parts[i];
     svg.appendChild(el);
     return { el, area };

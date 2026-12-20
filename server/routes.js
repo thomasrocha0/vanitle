@@ -6,14 +6,27 @@ import { getOrCreatePlayerId, HttpError, readJsonBody, sendJson } from './http-u
 
 const MAX_GUESS_LENGTH = 100;
 
-// GET /puzzle -> { id, date, plate, maxGuesses, state: { name, svg, textColor, textAreas } }
-// (never the answer)
+// GET /puzzle -> { id, date, plate, maxGuesses, state: { name, svg, textColor, textAreas },
+//                  progress: { guessesUsed, solved, answer } }
+// The answer is only included once this player's game is over.
 export function handlePuzzle(req, res) {
-  getOrCreatePlayerId(req, res); // make sure the player has an ID cookie before guessing
+  const playerId = getOrCreatePlayerId(req, res); // make sure the player has an ID cookie before guessing
   const date = todayKey();
   const puzzle = getTodaysPuzzle();
   if (!puzzle) throw new HttpError(404, 'No puzzle today');
-  sendJson(res, 200, toPublicPuzzle(puzzle, date));
+
+  // The player's guesses so far today, so a reload shows the same board.
+  const record = getRecord(playerId, date);
+  const gameOver = record.solved || record.guessesUsed >= MAX_GUESSES;
+
+  sendJson(res, 200, {
+    ...toPublicPuzzle(puzzle, date),
+    progress: {
+      guessesUsed: record.guessesUsed,
+      solved: record.solved,
+      answer: gameOver ? puzzle.answers[0] : null,
+    },
+  });
 }
 
 // POST /submit { puzzleId, guess } -> { correct, guessesLeft, answer }

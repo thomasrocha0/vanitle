@@ -46,7 +46,7 @@ vanitle/
 
 ### `GET /puzzle`
 
-Returns today's puzzle and the state plate to show it on. The response never includes the answer. Returns 404 on a day with no puzzle.
+Returns today's puzzle, the state plate to show it on, and the player's progress so far today. `progress.answer` is `null` until the player's game is over; otherwise the response never includes the answer. Returns 404 on a day with no puzzle.
 
 ```json
 {
@@ -59,7 +59,8 @@ Returns today's puzzle and the state plate to show it on. The response never inc
     "svg": "<svg ...>...</svg>",
     "textColor": "#111111",
     "textAreas": [{ "x": 22, "y": 46, "width": 256, "height": 72, "maxChars": 7 }]
-  }
+  },
+  "progress": { "guessesUsed": 2, "solved": false, "answer": null }
 }
 ```
 
@@ -122,11 +123,12 @@ Response:
 - The server rejects guesses after `maxGuesses` and decides when to reveal the answer.
 - **Why:** if only the browser counted guesses, players could get around the limit, and the server couldn't tell when it was safe to reveal the answer.
 
-### 7. The browser keeps a copy of today's game
+### 7. The server restores today's game on reload
 
-- `script.js` saves today's guesses and results in `localStorage`, keyed by date. On load it restores them, or starts over if the date has changed.
-- This copy only redraws the board. The server's count is the one that decides the game.
-- **Why:** refreshing the page shouldn't wipe the board. A browser copy restores it without an extra endpoint.
+- `GET /puzzle` includes the player's `progress` for today: guesses used, whether they solved it, and the answer once the game is over.
+- `script.js` draws the guess circles and the end-of-game message from it, and disables the form if the game is already over.
+- **Why:** the server already counts each player's guesses, so it can restore the board without a second copy in `localStorage` that could disagree with it.
+- **Limitation:** guess counts are kept in memory, so a server restart resets everyone's progress for the day.
 
 ### 8. Plate images have one or more text areas
 
