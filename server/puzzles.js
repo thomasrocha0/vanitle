@@ -1,7 +1,7 @@
 // Loads the puzzle list, picks today's puzzle and checks guesses.
 
 import { readFileSync } from 'node:fs';
-import { chooseState, statesForText, toPublicState } from './plates.js';
+import { stateForPuzzle } from './plates.js';
 
 export const MAX_GUESSES = 5;
 
@@ -13,10 +13,12 @@ if (!Array.isArray(puzzles) || puzzles.length === 0) {
   throw new Error('server/data/puzzles.json must contain at least one puzzle');
 }
 
-// Warn at startup about puzzles that no state could issue, instead of failing on their day.
+// Not dead code: called only so bad puzzles are reported at startup instead of on their day.
 for (const puzzle of puzzles) {
-  if (statesForText(puzzle.plate).length === 0) {
-    console.warn(`Warning: no state's plate rules allow puzzle ${puzzle.id} ("${puzzle.plate}")`);
+  try {
+    stateForPuzzle(puzzle);
+  } catch (err) {
+    console.warn(`Warning: ${err.message}`);
   }
 }
 
@@ -37,7 +39,7 @@ export function toPublicPuzzle(puzzle, date) {
     date,
     plate: puzzle.plate,
     maxGuesses: MAX_GUESSES,
-    state: toPublicState(chooseState(puzzle)),
+    state: stateForPuzzle(puzzle),
   };
 }
 

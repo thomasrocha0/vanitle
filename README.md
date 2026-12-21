@@ -17,3 +17,9 @@ Every day, everyone gets the same vanity plate, like `GR8 D8`, `L8RG8R` or `IM2B
 - **Backend:** a small Node.js server using only built-in modules (no framework or npm dependencies), with two endpoints:
   - `GET /puzzle` returns today's plate
   - `POST /submit` checks a guess
+
+## Development
+
+Install necessary dependencies and run
+
+`npm run start`

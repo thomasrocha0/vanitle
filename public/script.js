@@ -92,10 +92,10 @@ function renderPuzzle(p) {
   renderGuesses(guessesUsed, p.maxGuesses, solved);
 
   if (solved) {
-    showStatus(`Correct! The plate says "${answer}".`);
+    showStatus(`Solved!`);
     setFormEnabled(false);
   } else if (answer) {
-    showStatus(`Out of guesses. The plate says "${answer}".`);
+    showStatus(`Out of guesses.`);
     setFormEnabled(false);
   } else {
     showStatus('');
