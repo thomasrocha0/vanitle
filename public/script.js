@@ -1,6 +1,9 @@
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const PLATE_FONT = "'Arial Narrow', 'Roboto Condensed', Arial, sans-serif";
 
+const PRELOADED_PLATES = ['California', 'Hawaii', 'Nevada', 'New York', 'Texas', 'Minnesota'];
+const plateSvgs = new Map();
+
 const now = new Date();
 const nextMidnight = Date.UTC(
   now.getUTCFullYear(),
@@ -26,8 +29,25 @@ function getPuzzle() {
       document.getElementById('plateText').textContent = err.message;
     });
 }
-getPuzzle();
+const pageLoaded = new Promise(resolve => {
+  if (document.readyState === 'complete') resolve();
+  else window.addEventListener('load', resolve, { once: true });
+});
+
+Promise.all([getPuzzle(), pageLoaded]).then(preloadPlates);
 setTimeout(getPuzzle, nextMidnight - now);
+
+function plateUrl(stateName) {
+  return `plates/${stateName.toLowerCase().replace(/ /g, '-')}.svg`;
+}
+
+function preloadPlates() {
+  return Promise.allSettled(PRELOADED_PLATES.map(name =>
+    PlateButton.loadSvg(plateUrl(name))
+      .then(svg => plateSvgs.set(name, svg))
+      .catch(err => console.warn(`Could not preload the ${name} plate: ${err.message}`))
+  ));
+}
 
 // ---------- Guessing ----------
 

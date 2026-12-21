@@ -7,9 +7,10 @@
     <link rel="stylesheet" href="base.css">
     <link rel="stylesheet" href="wide.css" media="(min-width: 768px)">
     <link rel="stylesheet" href="narrow.css" media="(max-width: 767px)">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Notable&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="desert-road-still.png" fetchpriority="high">
+    <link rel="preload" as="font" type="font/ttf" href="fonts/Notable-Regular.ttf" crossorigin>
+    <link rel="preload" as="font" type="font/ttf" href="fonts/Montserrat-VariableFont_wght.ttf" crossorigin>
+    <script src="plate-button.js" defer></script>
     <script src="script.js" defer></script>
 </head>
 <body>
@@ -27,7 +28,12 @@
     </header>
     <main>
       <nav id="siteMenu" aria-label="Menu" data-visible="false">
-        <ul></ul>
+        <ul>
+          <li><plate-button src="plates/california.svg" text-color="#2e5cb0" text-box="22 46 256 72" label="How to play">HOW 2 PLAY</plate-button></li>
+          <li><plate-button src="plates/texas.svg" text-color="#111111" text-box="22 46 256 72" label="Stats">STATS</plate-button></li>
+          <li><plate-button src="plates/hawaii.svg" text-color="#000000" text-box="22 46 256 72" label="Contact Us">CONTACT US</plate-button></li>
+          <li><plate-button src="plates/new-york.svg" text-color="#1d3170" text-box="22 46 256 72" label="Settings">SETTINGS</plate-button></li>
+        </ul>
       </nav>
 
       <figure id="plate" aria-busy="true">

@@ -1,6 +1,6 @@
 // Serves files from public/ (index.html, styles.css, script.js, images...).
 
-import { readFile } from 'node:fs/promises';
+import { readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { HttpError } from './http-utils.js';
@@ -17,7 +17,12 @@ const MIME_TYPES = {
   '.jpg': 'image/jpeg',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
+  '.ttf': 'font/ttf',
+  '.woff2': 'font/woff2',
 };
+
+const PLATES_DIR = path.join(PUBLIC_DIR, 'plates') + path.sep;
+const PLATE_MAX_AGE = 60 * 60 * 24;
 
 export async function serveStatic(req, res, pathname) {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
@@ -38,15 +43,29 @@ export async function serveStatic(req, res, pathname) {
     throw new HttpError(403, 'Forbidden');
   }
 
-  let data;
+  let info;
   try {
-    data = await readFile(filePath);
+    info = await stat(filePath);
   } catch (err) {
-    if (err.code === 'ENOENT' || err.code === 'EISDIR') throw new HttpError(404, 'Not found');
+    if (err.code === 'ENOENT') throw new HttpError(404, 'Not found');
     throw err;
   }
+  if (!info.isFile()) throw new HttpError(404, 'Not found');
 
+  const cacheHeaders = {
+    'Cache-Control': filePath.startsWith(PLATES_DIR) ? `public, max-age=${PLATE_MAX_AGE}` : 'no-cache',
+    'Last-Modified': info.mtime.toUTCString(),
+  };
+
+  const since = Date.parse(req.headers['if-modified-since'] ?? '');
+  if (Number.isFinite(since) && Math.floor(info.mtimeMs / 1000) * 1000 <= since) {
+    res.writeHead(304, cacheHeaders);
+    res.end();
+    return;
+  }
+
+  const data = await readFile(filePath);
   const type = MIME_TYPES[path.extname(filePath).toLowerCase()] ?? 'application/octet-stream';
-  res.writeHead(200, { 'Content-Type': type, 'Content-Length': data.length });
+  res.writeHead(200, { ...cacheHeaders, 'Content-Type': type, 'Content-Length': data.length });
   res.end(req.method === 'HEAD' ? undefined : data);
 }

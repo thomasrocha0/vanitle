@@ -1,3 +1,27 @@
+@font-face {
+  font-family: 'Notable';
+  src: url("fonts/Notable-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url("fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url("fonts/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
   --frozen-water: #cffcffff;
   --pearl-aqua: #aaefdfff;
@@ -41,16 +65,10 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background: url("desert-road.gif") center / cover no-repeat;
+  background: url("desert-road-still.png") center / cover no-repeat;
   image-rendering: pixelated;
   opacity: 0.4;
   pointer-events: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  body::before {
-    background-image: url("desert-road-still.png");
-  }
 }
 
 h1 {
@@ -62,7 +80,8 @@ h1 {
 
 #pageDescription {
   margin: 0.25rem 0 0;
-  color: var(--muted);
+  font-family: Montserrat, Arial, sans-serif;
+  color: black;
 }
 
 /* ---------- Plate ---------- */
@@ -214,4 +233,19 @@ button:focus-visible {
 
 .footer {
   margin-top: auto;
+}
+
+plate-button {
+  display: inline-block;
+  aspect-ratio: var(--plate-aspect, 2 / 1);
+}
+
+#siteMenu li + li {
+  margin-top: 0.75rem;
+}
+
+#siteMenu plate-button {
+  display: block;
+  width: 100%;
+  max-width: 14rem;
 }

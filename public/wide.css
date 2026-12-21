@@ -103,8 +103,7 @@ footer p {
   width: var(--menu-width);
   margin: 0;
   text-align: left;
-  background: var(--surface);
-  border-right: 1px solid var(--border);
+  background: none;
   transform: translateX(-100%);
   visibility: hidden;
   /* visibility waits for the slide-out to finish, then hides the links from tab order */
