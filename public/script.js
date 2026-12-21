@@ -207,9 +207,31 @@ for (const toggle of document.querySelectorAll('[data-menu-toggle]')) {
   toggle.addEventListener('click', () => setOpen(toggle.dataset.expanded !== 'true'));
 
   document.addEventListener('keydown', (event) => {
+    // Escape inside an open dialog closes only the dialog, so focus can return to its menu button.
+    if (document.querySelector('dialog[open]')) return;
     if (event.key === 'Escape' && toggle.dataset.expanded === 'true') {
       setOpen(false);
       toggle.focus();
     }
+  });
+}
+
+for (const opener of document.querySelectorAll('[data-opens]')) {
+  const dialog = document.getElementById(opener.dataset.opens);
+  if (!(dialog instanceof HTMLDialogElement)) {
+    console.warn(`No <dialog id="${opener.dataset.opens}"> for`, opener);
+    continue;
+  }
+  opener.addEventListener('click', () => dialog.showModal());
+}
+
+for (const dialog of document.querySelectorAll('dialog.modal')) {
+  dialog.addEventListener('click', (event) => {
+    // Backdrop clicks target the dialog itself, but so do clicks on its padding, so check the position.
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    const inside = event.clientX >= box.left && event.clientX <= box.right
+      && event.clientY >= box.top && event.clientY <= box.bottom;
+    if (!inside) dialog.close();
   });
 }

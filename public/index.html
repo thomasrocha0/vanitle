@@ -29,10 +29,10 @@
     <main>
       <nav id="siteMenu" aria-label="Menu" data-visible="false">
         <ul>
-          <li><plate-button src="plates/california.svg" text-color="#2e5cb0" text-box="22 46 256 72" label="How to play">HOW 2 PLAY</plate-button></li>
-          <li><plate-button src="plates/texas.svg" text-color="#111111" text-box="22 46 256 72" label="Stats">STATS</plate-button></li>
-          <li><plate-button src="plates/hawaii.svg" text-color="#000000" text-box="22 46 256 72" label="Contact Us">CONTACT US</plate-button></li>
-          <li><plate-button src="plates/new-york.svg" text-color="#1d3170" text-box="22 46 256 72" label="Settings">SETTINGS</plate-button></li>
+          <li><plate-button src="plates/california.svg" text-color="#2e5cb0" text-box="22 46 256 72" label="How to play" data-opens="howToPlayModal">HOW 2 PLAY</plate-button></li>
+          <li><plate-button src="plates/texas.svg" text-color="#111111" text-box="22 46 256 72" label="Stats" data-opens="statsModal">STATS</plate-button></li>
+          <li><plate-button src="plates/hawaii.svg" text-color="#000000" text-box="22 46 256 72" label="Contact Us" data-opens="contactModal">CONTACT US</plate-button></li>
+          <li><plate-button src="plates/new-york.svg" text-color="#1d3170" text-box="22 46 256 72" label="Settings" data-opens="settingsModal">SETTINGS</plate-button></li>
         </ul>
       </nav>
 
@@ -54,6 +54,16 @@
     <footer>
       <p>&copy; 2026 Plate Cipher. All rights reserved.</p>
     </footer>
+    <dialog class="modal" id="howToPlayModal">
+      <h2 aria-label="How to Play">How 2 Play</h2>
+      <p>Guess the vanity plate each day. You have a limited number of attempts, so think carefully!</p>
+    </dialog>
+    <dialog class="modal" id="statsModal">
+    </dialog>
+    <dialog class="modal" id="contactModal">
+    </dialog>
+    <dialog class="modal" id="settingsModal">
+    </dialog>
   </div>
   <aside id="left-rail" class="ad-rail" aria-label="Advertisement"></aside>
   <aside id="right-rail" class="ad-rail" aria-label="Advertisement"></aside>
