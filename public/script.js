@@ -173,3 +173,23 @@ function splitText(text, areas) {
     return part;
   });
 }
+
+for (const toggle of document.querySelectorAll('[data-menu-toggle]')) {
+  const menu = document.getElementById(toggle.dataset.menuToggle);
+
+  const setOpen = (open) => {
+    toggle.dataset.expanded = open;
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.dataset.visible = open;
+  };
+
+  toggle.addEventListener('click', () => setOpen(toggle.dataset.expanded !== 'true'));
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.dataset.expanded === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+}

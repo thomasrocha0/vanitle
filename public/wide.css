@@ -1,23 +1,55 @@
 body {
-  --rail-width: max(3rem, 10vw);
-
-  display: grid;
-  grid-template-columns: var(--rail-width) minmax(0, 1fr) var(--rail-width);
-  grid-template-rows: auto 1fr auto;
-  grid-template-areas:
-    "left header right"
-    "left main   right"
-    "left footer right";
+  --rail-width: max(3rem, 12.5vw);
+  flex-direction: row;
 }
 
-header      { grid-area: header; }
-main        { grid-area: main; }
-footer      { grid-area: footer; }
-#left-rail  { grid-area: left; }
-#right-rail { grid-area: right; }
+#left-rail  { order: -1; }
+#right-rail { order: 1; }
+
+.ad-rail {
+  --road-width: 1.5vw;
+  --road-color: #1c1c1c;
+  --lane-color: #f5c400;
+  --dash: calc(var(--road-width) / 2);
+  --gap: calc(var(--road-width) / 2);
+  --lane-period: calc(var(--dash) + var(--gap));
+  --lane-speed: 0.35s;
+
+  position: relative;
+  flex: 0 0 var(--rail-width);
+  background: var(--bg);
+}
+
+.ad-rail::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  width: var(--road-width);
+  background:
+    linear-gradient(
+      to bottom,
+      var(--lane-color) 0 var(--dash),
+      transparent var(--dash)
+    ) 50% 0 / 2px var(--lane-period) repeat-y,
+    var(--road-color);
+  animation: lane-scroll var(--lane-speed) linear infinite;
+}
+
+@keyframes lane-scroll {
+  to { background-position: 50% var(--lane-period), 0 0; }
+}
+
+#left-rail::after  { right: 0; }
+#right-rail::after { left: 0; }
+
+.page-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
 
 header {
-  margin-bottom: 1.5rem;
   padding: 0.75rem 1rem;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
@@ -37,14 +69,19 @@ header > #pageDescription {
   grid-column: 1 / -1;
 }
 
-
-
 main {
-  width: 100%;
-  max-width: 34rem;
-  margin: 0 auto;
+  --menu-width: min(16rem, 50%);
+
+  flex: 1;
+  position: relative;
+  overflow: hidden;
   padding: 2rem 1rem 3rem;
   text-align: center;
+}
+
+main > * {
+  max-width: 34rem;
+  margin-inline: auto;
 }
 
 footer {
@@ -58,7 +95,41 @@ footer p {
   margin: 0;
 }
 
-.ad-rail {
+#siteMenu {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  z-index: 1;
+  width: var(--menu-width);
+  margin: 0;
+  text-align: left;
   background: var(--surface);
+  border-right: 1px solid var(--border);
+  transform: translateX(-100%);
+  visibility: hidden;
+  /* visibility waits for the slide-out to finish, then hides the links from tab order */
+  transition: transform 0.3s ease, visibility 0s linear 0.3s;
 }
 
+#siteMenu[data-visible="true"] {
+  transform: none;
+  visibility: visible;
+  transition: transform 0.3s ease;
+}
+
+#siteMenu ul {
+  margin: 0;
+  padding: 1rem 0.5rem;
+  list-style: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #siteMenu,
+  #siteMenu[data-visible="true"] {
+    transition: none;
+  }
+
+  .ad-rail::after {
+    animation: none;
+  }
+}

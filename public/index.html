@@ -13,36 +13,42 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <button id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
-      <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
-        <rect x="0" y="3"  width="24" height="4" />
-        <rect x="0" y="10" width="24" height="4" />
-        <rect x="0" y="17" width="24" height="4" />
-      </svg>
-    </button>
-    <h1 id="heading">PL8 CY4 </h1>
-    <p id="pageDescription">Welcome to Plate Cipher, the daily vanity plate deciphering game!</p>
-  </header>
-  <main>
-    <figure id="plate" aria-busy="true">
-      <p id="plateText" class="placeholder">Loading today's plate…</p>
-      <figcaption id="plateCaption"></figcaption>
-    </figure>
+  <div class="page-content">
+    <header>
+      <button id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu" data-menu-toggle="siteMenu" data-expanded="false">
+        <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+          <rect x="0" y="3"  width="24" height="4" />
+          <rect x="0" y="10" width="24" height="4" />
+          <rect x="0" y="17" width="24" height="4" />
+        </svg>
+      </button>
+      <h1 id="heading">PL8 CY4 </h1>
+      <p id="pageDescription">Welcome to Plate Cipher, the daily vanity plate deciphering game!</p>
+    </header>
+    <main>
+      <nav id="siteMenu" aria-label="Menu" data-visible="false">
+        <ul></ul>
+      </nav>
 
-    <form method="post" action="/submit">
-      <label for="guess">What does the plate say?</label>
-      <input type="text" id="guess" name="guess" autocomplete="off" spellcheck="false" required aria-describedby="guessesLeft">
-      <button type="submit">Submit</button>
-    </form>
+      <figure id="plate" aria-busy="true">
+        <p id="plateText" class="placeholder">Loading today's plate…</p>
+        <figcaption id="plateCaption"></figcaption>
+      </figure>
 
-    <ol id="guessCircles" aria-hidden="true"></ol>
-    <p id="guessesLeft" class="visually-hidden" aria-live="polite"></p>
-    <p id="status" role="status"></p>
-  </main>
-  <footer>
-    <p>&copy; 2026 Plate Cipher. All rights reserved.</p>
-  </footer>
+      <form method="post" action="/submit">
+        <label for="guess">What does the plate say?</label>
+        <input type="text" id="guess" name="guess" autocomplete="off" spellcheck="false" required aria-describedby="guessesLeft">
+        <button type="submit">Submit</button>
+      </form>
+
+      <ol id="guessCircles" aria-hidden="true"></ol>
+      <p id="guessesLeft" class="visually-hidden" aria-live="polite"></p>
+      <p id="status" role="status"></p>
+    </main>
+    <footer>
+      <p>&copy; 2026 Plate Cipher. All rights reserved.</p>
+    </footer>
+  </div>
   <aside id="left-rail" class="ad-rail" aria-label="Advertisement"></aside>
   <aside id="right-rail" class="ad-rail" aria-label="Advertisement"></aside>
 </body>
