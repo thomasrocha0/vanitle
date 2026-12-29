@@ -38,7 +38,6 @@
 
       <figure id="plate" aria-busy="true">
         <p id="plateText" class="placeholder">Loading today's plate…</p>
-        <figcaption id="plateCaption"></figcaption>
       </figure>
 
       <form method="post" action="/submit">
@@ -61,6 +60,19 @@
     <dialog class="modal" id="statsModal">
     </dialog>
     <dialog class="modal" id="contactModal">
+      <h2>Submit a Puzzle</h2>
+      <p>Fill out the form below to submit a new puzzle for review. Include your name for a shout out if it gets accepted!</p>
+      <form>
+        <label for="puzzle">Puzzle</label>
+        <input type="text" id="puzzle" name="name" required maxlength="8" pattern="(?=.*[A-Za-z0-9])[A-Za-z0-9 \-]{1,8}" title="Up to 8 letters, numbers, spaces or dashes" autocomplete="off" spellcheck="false" autocapitalize="characters">
+        <label for="answer">Answer</label>
+        <textarea id="answer" name="answer" required></textarea>
+        <label for="state">Chosen State</label>
+        <input type="text" id="state" name="state" maxlength="20">
+        <label for="contributor">Contributor</label>
+        <input type="text" id="contributor" name="contributor">
+        <button type="submit">Send</button>
+      </form>
     </dialog>
     <dialog class="modal" id="settingsModal">
     </dialog>

@@ -1,23 +1,26 @@
 body {
   --rail-width: max(3rem, 12.5vw);
+
+  display: flex;
   flex-direction: row;
+  position: relative;
+  margin: 0;
+  min-height: 100vh;
 }
+
+/* ---------- Ad rails ---------- */
 
 #left-rail  { order: -1; }
 #right-rail { order: 1; }
 
 .ad-rail {
   --road-width: 1.5vw;
-  --road-color: #1c1c1c;
-  --lane-color: #f5c400;
   --dash: calc(var(--road-width) / 2);
   --gap: calc(var(--road-width) / 2);
   --lane-period: calc(var(--dash) + var(--gap));
-  --lane-speed: 0.35s;
 
   position: relative;
   flex: 0 0 var(--rail-width);
-  background: var(--bg);
 }
 
 .ad-rail::after {
@@ -25,22 +28,12 @@ body {
   position: absolute;
   inset-block: 0;
   width: var(--road-width);
-  background:
-    linear-gradient(
-      to bottom,
-      var(--lane-color) 0 var(--dash),
-      transparent var(--dash)
-    ) 50% 0 / 2px var(--lane-period) repeat-y,
-    var(--road-color);
-  animation: lane-scroll var(--lane-speed) linear infinite;
-}
-
-@keyframes lane-scroll {
-  to { background-position: 50% var(--lane-period), 0 0; }
 }
 
 #left-rail::after  { right: 0; }
 #right-rail::after { left: 0; }
+
+/* ---------- Page ---------- */
 
 .page-content {
   flex: 1;
@@ -69,6 +62,14 @@ header > #pageDescription {
   grid-column: 1 / -1;
 }
 
+h1 {
+  margin: 0;
+}
+
+#pageDescription {
+  margin: 0.25rem 0 0;
+}
+
 main {
   --menu-width: min(16rem, 50%);
 
@@ -87,13 +88,80 @@ main > * {
 footer {
   padding: 1rem;
   text-align: center;
-  color: var(--muted);
-  font-size: 0.9rem;
 }
 
 footer p {
   margin: 0;
 }
+
+/* ---------- Plate ---------- */
+
+#plate {
+  margin: 0 auto 1.5rem;
+  max-width: 30rem;
+}
+
+#plate svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#plateText.placeholder {
+  display: grid;
+  place-items: center;
+  margin: 0;
+}
+
+#plateCaption {
+  margin-top: 0.6rem;
+}
+
+/* ---------- Guess form ---------- */
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+label {
+  flex-basis: 100%;
+}
+
+input {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 0.65rem 0.8rem;
+}
+
+button[type="submit"] {
+  padding: 0.65rem 1.25rem;
+}
+
+#menuToggle {
+  display: inline-grid;
+  place-items: center;
+  padding: 0.65rem 0.65rem;
+}
+
+/* ---------- Guess circles ---------- */
+
+#guessCircles {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1rem auto 0;
+  padding: 0;
+}
+
+#guessCircles li {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+/* ---------- Menu ---------- */
 
 #siteMenu {
   position: absolute;
@@ -103,7 +171,6 @@ footer p {
   width: var(--menu-width);
   margin: 0;
   text-align: left;
-  background: none;
   transform: translateX(-100%);
   visibility: hidden;
   /* visibility waits for the slide-out to finish, then hides the links from tab order */
@@ -119,16 +186,77 @@ footer p {
 #siteMenu ul {
   margin: 0;
   padding: 1rem 0.5rem;
-  list-style: none;
+}
+
+#siteMenu li + li {
+  margin-top: 0.75rem;
+}
+
+#siteMenu plate-button {
+  display: block;
+  width: 100%;
+  max-width: 14rem;
+}
+
+/* ---------- Modals ---------- */
+
+.modal[open] {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h2 {
+    margin: 0 0 1rem 0;
+    text-align: center;
+  }
+}
+
+#puzzle {
+  flex: none;
+  width: min(100%, 21rem);
+  padding: 0 1rem;
+  text-align: center;
+}
+
+#contactModal form {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.4rem;
+  width: min(100%, 26rem);
+
+  label {
+    flex-basis: auto;
+    margin-top: 0.9rem;
+  }
+
+  label:first-of-type {
+    margin-top: 0;
+  }
+
+  textarea,
+  #state,
+  #contributor {
+    flex: none;
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+  }
+
+  textarea {
+    min-height: 5.5rem;
+  }
+
+  button[type="submit"] {
+    width: 100%;
+    margin-top: 1.25rem;
+    padding: 0.8rem 1.25rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   #siteMenu,
   #siteMenu[data-visible="true"] {
     transition: none;
-  }
-
-  .ad-rail::after {
-    animation: none;
   }
 }

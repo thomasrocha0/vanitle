@@ -176,7 +176,6 @@ function renderPlate(state, text) {
     }
   }
 
-  document.getElementById('plateCaption').textContent = state.name;
   figure.removeAttribute('aria-busy');
 }
 
@@ -235,3 +234,14 @@ for (const dialog of document.querySelectorAll('dialog.modal')) {
     if (!inside) dialog.close();
   });
 }
+
+const plateInput = document.getElementById('puzzle');
+plateInput?.addEventListener('input', () => {
+  const { value, selectionStart } = plateInput;
+  const cleaned = value.replace(/[^A-Za-z0-9 -]/g, '').slice(0, 8);
+  if (cleaned === value) return;
+  // Setting value jumps the caret to the end, so put it back where the user was typing.
+  const caret = value.slice(0, selectionStart).replace(/[^A-Za-z0-9 -]/g, '').length;
+  plateInput.value = cleaned;
+  plateInput.setSelectionRange(Math.min(caret, cleaned.length), Math.min(caret, cleaned.length));
+});

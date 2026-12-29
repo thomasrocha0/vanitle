@@ -1,13 +1,16 @@
-@import url("base.css");
-
-
-#siteMenu[data-visible="false"] {
-  display: none;
+body {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin: 0;
+  min-height: 100vh;
 }
 
 .ad-rail {
   display: none;
 }
+
+/* ---------- Page ---------- */
 
 .page-content {
   flex: 1;
@@ -15,6 +18,153 @@
   flex-direction: column;
 }
 
+h1 {
+  margin: 0;
+}
+
+#pageDescription {
+  margin: 0.25rem 0 0;
+}
+
 main {
   flex: 1;
+}
+
+/* ---------- Plate ---------- */
+
+#plate {
+  margin: 0 auto 1.5rem;
+  max-width: 30rem;
+}
+
+#plate svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#plateText.placeholder {
+  display: grid;
+  place-items: center;
+  margin: 0;
+}
+
+#plateCaption {
+  margin-top: 0.6rem;
+}
+
+/* ---------- Guess form ---------- */
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+label {
+  flex-basis: 100%;
+}
+
+input {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 0.65rem 0.8rem;
+}
+
+button[type="submit"] {
+  padding: 0.65rem 1.25rem;
+}
+
+#menuToggle {
+  display: inline-grid;
+  place-items: center;
+  padding: 0.65rem 0.65rem;
+}
+
+/* ---------- Guess circles ---------- */
+
+#guessCircles {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1rem auto 0;
+  padding: 0;
+}
+
+#guessCircles li {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+/* ---------- Menu ---------- */
+
+#siteMenu[data-visible="false"] {
+  display: none;
+}
+
+#siteMenu li + li {
+  margin-top: 0.75rem;
+}
+
+#siteMenu plate-button {
+  display: block;
+  width: 100%;
+  max-width: 14rem;
+}
+
+/* ---------- Modals ---------- */
+
+.modal[open] {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h2 {
+    margin: 0 0 1rem 0;
+    text-align: center;
+  }
+}
+
+#puzzle {
+  flex: none;
+  width: min(100%, 21rem);
+  padding: 0 1rem;
+  text-align: center;
+}
+
+#contactModal form {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.4rem;
+  width: min(100%, 26rem);
+
+  label {
+    flex-basis: auto;
+    margin-top: 0.9rem;
+  }
+
+  label:first-of-type {
+    margin-top: 0;
+  }
+
+  textarea,
+  #state,
+  #contributor {
+    flex: none;
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+  }
+
+  textarea {
+    min-height: 5.5rem;
+  }
+
+  button[type="submit"] {
+    width: 100%;
+    margin-top: 1.25rem;
+    padding: 0.8rem 1.25rem;
+  }
 }
